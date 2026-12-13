@@ -346,6 +346,5 @@ Across all five projects, standard Linux administrative primitives — Bash auto
 ---
 
 <p align="center">
-  <b>Harshit Shrivastava</b> · 25SCSE1290020 · Galgotias University<br>
-  Faculty Guide: Dr. Dikhi T
+  <b>Harshit Shrivastava</b> · Galgotias University<br>
 </p>
