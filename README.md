@@ -13,12 +13,9 @@
 
 | Detail | Information |
 |---|---|
-| **Student Name** | Harshit Shrivastava |
-| **Admission Number** | 25SCSE1290020 |
+| **Student Name** | Harshit Shrivastav |
 | **Institute / University** | Galgotias University |
-| **Department** | School of Computing Science and Engineering (SCSE) |
-| **Session / Semester** | 2025–2029 / 2026–27, Semester 3 |
-| **Faculty Guide** | Dr. Dikhi T |
+| **Department** | Cyber Security |
 | **Repository** | [github.com/harshshrii-2000/Linux-Administration](http://github.com/harshshrii-2000/Linux-Administration) |
 
 ---
